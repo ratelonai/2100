@@ -4,6 +4,8 @@
 
 **İzle:** https://ratelonai.github.io/2100/
 
+**Videosu:** https://youtu.be/VLFeV84IxUs
+
 Bilgisayarda, tam ekran ve kulaklıkla izlemek en iyisi. Filmde ani ışık parlamaları var.
 
 | Tuş | Ne yapar |
